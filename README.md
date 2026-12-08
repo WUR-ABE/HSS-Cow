@@ -1,13 +1,12 @@
 # Hybrid State-Space Model of Individual Dairy Cows
 
->**The code will be made publicly available upon publication of the paper, expected by September.**
-
 ![Hybrid model architecture](assets/hybrid.jpg "Hybrid model architecture")
 > **Figure: Architecture of the hybrid state-space model for an average dairy cow**\
 > Maedeh Sadeghi, Sjoerd Boersma, Jan Dijkstra, Simon van Mourik, Peter Groot Koerkamp, and Eldert van Henten
 
 ## About
 Official implementation of the paper '*From Herd-Level to Individualized Control: A Hybrid State-Space Model for Feeding Individual Dairy Cows*'.
+DOI: 10.1016/j.ifacol.2025.11.783
 
 This model is designed to predict individual cow responses—such as milk yield, methane emissions, and body weight changes—to varying feed intake.
 
