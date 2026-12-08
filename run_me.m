@@ -9,7 +9,7 @@
 % If you use this model, please cite:
 % Sadeghi et al., "From Herd-Level to Individualized Control: A Hybrid State-Space Model 
 % for Feeding Individual Dairy Cows" (accepted in IFAC 2025). 
-% DOI will be added when available.
+% DOI: 10.1016/j.ifacol.2025.11.783
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
