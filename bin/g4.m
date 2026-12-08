@@ -120,7 +120,11 @@ y_4 = ((Y_F_Ref + U_D_F*delta_Y_D)/p.e_F + delta_Y_X/(0.75*p.e_F)) + ...
 
 y_5 = y_1*(14 - 0.375*us'*EE + 0.224*us'*NDF);      % Enteric methane production (g)
 
-ys = [y_1; y_2; y_3; y_4; y_5];
+y_6 = ((Y_F_Ref + U_D_F*delta_Y_D)/p.e_F + delta_Y_X/(0.75*p.e_F)); % milk fat (kg)
+
+y_7 =  Y_P_e/p.e_P; % Milk protein (kg)
+
+ys = [y_1; y_2; y_3; y_4; y_5; y_6; y_7];
 
 end
 

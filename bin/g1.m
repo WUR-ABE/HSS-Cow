@@ -70,7 +70,11 @@ y_4 = 0;                                            % Milk production (kg)
 
 y_5 = y_1*(14 - 0.375*us'*EE + 0.224*us'*NDF);      % Enteric methane production (g)
 
-ys = [y_1; y_2; y_3; y_4; y_5];
+y_6 = 0; % milk fat (kg)
+
+y_7 = 0; % Milk protein (kg)
+
+ys = [y_1; y_2; y_3; y_4; y_5; y_6; y_7];
 
 end
 

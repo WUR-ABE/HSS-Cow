@@ -74,8 +74,7 @@ p.Z = p.epsilon*exp(-log(p.epsilon)/(1-exp(-p.alpha*p.phi)));
 p.PCI = 83;                    % Parturition to conception interval
 
 %% 
-ops.nr = 0;       % #references
-ops.ny = 5;       % #measurements
+ops.ny = 7;       % #measurements
 ops.nx = 11;      % #states
 ops.nu = 9;       % #control signals
 ops.nd = 0;       % #disturbances
